@@ -5,267 +5,267 @@
  "rows": [
   {
    "check": "baseline: world growth median t=4",
-   "ts": 2.407,
-   "python": 2.409,
+   "ts": 2.193,
+   "python": 2.196,
    "tol": 0.06,
    "ok": true
   },
   {
    "check": "baseline: world growth 5% t=4",
-   "ts": 1.066,
-   "python": 1.115,
+   "ts": 0.829,
+   "python": 0.89,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: world growth 95% t=4",
-   "ts": 3.676,
-   "python": 3.677,
+   "ts": 3.485,
+   "python": 3.496,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: world growth median t=8",
-   "ts": 2.734,
-   "python": 2.728,
+   "ts": 2.688,
+   "python": 2.684,
    "tol": 0.06,
    "ok": true
   },
   {
    "check": "baseline: world growth 5% t=8",
-   "ts": 1.17,
-   "python": 1.126,
+   "ts": 1.097,
+   "python": 1.059,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: world growth 95% t=8",
-   "ts": 4.226,
-   "python": 4.199,
+   "ts": 4.201,
+   "python": 4.176,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: world growth median t=20",
-   "ts": 2.75,
-   "python": 2.714,
+   "ts": 2.808,
+   "python": 2.773,
    "tol": 0.06,
    "ok": true
   },
   {
    "check": "baseline: world growth 5% t=20",
-   "ts": 0.879,
-   "python": 0.848,
+   "ts": 0.948,
+   "python": 0.907,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: world growth 95% t=20",
-   "ts": 4.384,
-   "python": 4.351,
+   "ts": 4.444,
+   "python": 4.409,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: world growth median t=40",
-   "ts": 2.711,
-   "python": 2.714,
+   "ts": 2.721,
+   "python": 2.726,
    "tol": 0.06,
    "ok": true
   },
   {
    "check": "baseline: world growth 5% t=40",
-   "ts": 0.726,
-   "python": 0.68,
+   "ts": 0.761,
+   "python": 0.708,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: world growth 95% t=40",
    "ts": 4.431,
-   "python": 4.456,
+   "python": 4.461,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: G median t=1",
-   "ts": -0.047,
-   "python": -0.05,
+   "ts": 0.357,
+   "python": 0.354,
    "tol": 0.05,
    "ok": true
   },
   {
    "check": "baseline: G median t=2",
-   "ts": -0.03,
-   "python": -0.032,
+   "ts": 0.297,
+   "python": 0.294,
    "tol": 0.05,
    "ok": true
   },
   {
    "check": "baseline: G median t=4",
-   "ts": -0.013,
-   "python": -0.026,
+   "ts": 0.21,
+   "python": 0.196,
    "tol": 0.05,
    "ok": true
   },
   {
    "check": "baseline: stress share mean t=8",
-   "ts": 0.018,
-   "python": 0.019,
+   "ts": 0.02,
+   "python": 0.021,
    "tol": 0.012,
    "ok": true
   },
   {
    "check": "baseline: stress share mean t=20",
-   "ts": 0.038,
-   "python": 0.037,
+   "ts": 0.036,
+   "python": 0.035,
    "tol": 0.012,
    "ok": true
   },
   {
    "check": "baseline: stress share mean t=40",
-   "ts": 0.055,
-   "python": 0.053,
+   "ts": 0.051,
+   "python": 0.049,
    "tol": 0.012,
    "ok": true
   },
   {
    "check": "baseline: USA P(stress 5y)",
    "ts": 0.07,
-   "python": 0.075,
+   "python": 0.074,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "baseline: USA P(recession 2y)",
-   "ts": 0.268,
-   "python": 0.263,
+   "ts": 0.33,
+   "python": 0.322,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "baseline: USA debt median 10y",
-   "ts": 152.179,
-   "python": 152.4,
-   "tol": 3.048,
+   "ts": 151.771,
+   "python": 152,
+   "tol": 3.04,
    "ok": true
   },
   {
    "check": "baseline: USA growth median 4q",
-   "ts": 1.348,
-   "python": 1.35,
+   "ts": 1.131,
+   "python": 1.13,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: DEU P(stress 5y)",
    "ts": 0.079,
-   "python": 0.083,
+   "python": 0.084,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "baseline: DEU P(recession 2y)",
-   "ts": 0.598,
-   "python": 0.605,
+   "ts": 0.647,
+   "python": 0.655,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "baseline: DEU debt median 10y",
-   "ts": 87.662,
+   "ts": 87.617,
    "python": 87.7,
    "tol": 1.754,
    "ok": true
   },
   {
    "check": "baseline: DEU growth median 4q",
-   "ts": 0.79,
-   "python": 0.79,
+   "ts": 0.627,
+   "python": 0.62,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: FRA P(stress 5y)",
-   "ts": 0.076,
+   "ts": 0.075,
    "python": 0.073,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "baseline: FRA P(recession 2y)",
-   "ts": 0.526,
-   "python": 0.512,
+   "ts": 0.583,
+   "python": 0.569,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "baseline: FRA debt median 10y",
-   "ts": 130.666,
+   "ts": 130.637,
    "python": 130.6,
    "tol": 2.612,
    "ok": true
   },
   {
    "check": "baseline: FRA growth median 4q",
-   "ts": 1.06,
-   "python": 1.07,
+   "ts": 0.901,
+   "python": 0.91,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: ITA P(stress 5y)",
-   "ts": 0.103,
-   "python": 0.099,
+   "ts": 0.102,
+   "python": 0.1,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "baseline: ITA P(recession 2y)",
-   "ts": 0.767,
-   "python": 0.756,
+   "ts": 0.81,
+   "python": 0.799,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "baseline: ITA debt median 10y",
-   "ts": 138.696,
+   "ts": 138.663,
    "python": 138.7,
    "tol": 2.774,
    "ok": true
   },
   {
    "check": "baseline: ITA growth median 4q",
-   "ts": 0.364,
-   "python": 0.37,
+   "ts": 0.203,
+   "python": 0.21,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: ESP P(stress 5y)",
    "ts": 0.107,
-   "python": 0.103,
+   "python": 0.105,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "baseline: ESP P(recession 2y)",
-   "ts": 0.323,
-   "python": 0.321,
+   "ts": 0.37,
+   "python": 0.373,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "baseline: ESP debt median 10y",
-   "ts": 96.831,
-   "python": 96.6,
-   "tol": 1.932,
+   "ts": 96.864,
+   "python": 96.7,
+   "tol": 1.934,
    "ok": true
   },
   {
    "check": "baseline: ESP growth median 4q",
-   "ts": 1.108,
-   "python": 1.1,
+   "ts": 0.94,
+   "python": 0.94,
    "tol": 0.12,
    "ok": true
   },
@@ -278,169 +278,169 @@
   },
   {
    "check": "baseline: GBR P(recession 2y)",
-   "ts": 0.38,
-   "python": 0.372,
+   "ts": 0.436,
+   "python": 0.428,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "baseline: GBR debt median 10y",
-   "ts": 96.542,
-   "python": 96.6,
-   "tol": 1.932,
+   "ts": 96.602,
+   "python": 96.7,
+   "tol": 1.934,
    "ok": true
   },
   {
    "check": "baseline: GBR growth median 4q",
-   "ts": 1.118,
-   "python": 1.11,
+   "ts": 0.937,
+   "python": 0.93,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: JPN P(stress 5y)",
-   "ts": 0.165,
-   "python": 0.155,
+   "ts": 0.167,
+   "python": 0.159,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "baseline: JPN P(recession 2y)",
-   "ts": 0.806,
-   "python": 0.8,
+   "ts": 0.856,
+   "python": 0.848,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "baseline: JPN debt median 10y",
-   "ts": 217.549,
-   "python": 217.4,
-   "tol": 4.348,
+   "ts": 217.199,
+   "python": 217,
+   "tol": 4.34,
    "ok": true
   },
   {
    "check": "baseline: JPN growth median 4q",
-   "ts": 0.263,
-   "python": 0.28,
+   "ts": 0.064,
+   "python": 0.09,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: CAN P(stress 5y)",
-   "ts": 0.08,
-   "python": 0.079,
+   "ts": 0.077,
+   "python": 0.078,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "baseline: CAN P(recession 2y)",
-   "ts": 0.12,
-   "python": 0.123,
+   "ts": 0.143,
+   "python": 0.147,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "baseline: CAN debt median 10y",
-   "ts": 127.123,
-   "python": 127.2,
-   "tol": 2.544,
+   "ts": 127.09,
+   "python": 127.1,
+   "tol": 2.542,
    "ok": true
   },
   {
    "check": "baseline: CAN growth median 4q",
-   "ts": 2.529,
-   "python": 2.55,
+   "ts": 2.308,
+   "python": 2.33,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: KOR P(stress 5y)",
    "ts": 0.075,
-   "python": 0.077,
+   "python": 0.078,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "baseline: KOR P(recession 2y)",
-   "ts": 0.291,
-   "python": 0.287,
+   "ts": 0.338,
+   "python": 0.334,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "baseline: KOR debt median 10y",
-   "ts": 48.223,
-   "python": 48.3,
+   "ts": 48.325,
+   "python": 48.4,
    "tol": 1.5,
    "ok": true
   },
   {
    "check": "baseline: KOR growth median 4q",
-   "ts": 1.047,
-   "python": 1.05,
+   "ts": 0.899,
+   "python": 0.9,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: AUS P(stress 5y)",
-   "ts": 0.09,
-   "python": 0.085,
+   "ts": 0.091,
+   "python": 0.086,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "baseline: AUS P(recession 2y)",
-   "ts": 0.19,
-   "python": 0.193,
+   "ts": 0.234,
+   "python": 0.237,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "baseline: AUS debt median 10y",
-   "ts": 60.662,
+   "ts": 60.762,
    "python": 60.8,
    "tol": 1.5,
    "ok": true
   },
   {
    "check": "baseline: AUS growth median 4q",
-   "ts": 1.559,
-   "python": 1.57,
+   "ts": 1.358,
+   "python": 1.37,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: CHN P(stress 5y)",
-   "ts": 0.09,
+   "ts": 0.087,
    "python": 0.085,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "baseline: CHN P(recession 2y)",
-   "ts": 0.058,
-   "python": 0.063,
+   "ts": 0.075,
+   "python": 0.077,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "baseline: CHN debt median 10y",
-   "ts": 134.065,
-   "python": 134.3,
-   "tol": 2.686,
+   "ts": 134.028,
+   "python": 134.2,
+   "tol": 2.684,
    "ok": true
   },
   {
    "check": "baseline: CHN growth median 4q",
-   "ts": 2.878,
-   "python": 2.91,
+   "ts": 2.642,
+   "python": 2.67,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: IND P(stress 5y)",
-   "ts": 0.131,
-   "python": 0.123,
+   "ts": 0.129,
+   "python": 0.12,
    "tol": 0.025,
    "ok": true
   },
@@ -453,239 +453,239 @@
   },
   {
    "check": "baseline: IND debt median 10y",
-   "ts": 87.885,
-   "python": 87.9,
-   "tol": 1.758,
+   "ts": 87.943,
+   "python": 88,
+   "tol": 1.76,
    "ok": true
   },
   {
    "check": "baseline: IND growth median 4q",
-   "ts": 6.675,
-   "python": 6.68,
+   "ts": 6.469,
+   "python": 6.47,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: BRA P(stress 5y)",
-   "ts": 0.109,
-   "python": 0.114,
+   "ts": 0.107,
+   "python": 0.113,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "baseline: BRA P(recession 2y)",
-   "ts": 0.408,
-   "python": 0.4,
+   "ts": 0.481,
+   "python": 0.475,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "baseline: BRA debt median 10y",
-   "ts": 124.981,
+   "ts": 125.027,
    "python": 125.1,
    "tol": 2.502,
    "ok": true
   },
   {
    "check": "baseline: BRA growth median 4q",
-   "ts": 0.998,
-   "python": 1.01,
+   "ts": 0.743,
+   "python": 0.76,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: MEX P(stress 5y)",
-   "ts": 0.122,
-   "python": 0.121,
+   "ts": 0.118,
+   "python": 0.119,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "baseline: MEX P(recession 2y)",
-   "ts": 0.32,
-   "python": 0.324,
+   "ts": 0.367,
+   "python": 0.369,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "baseline: MEX debt median 10y",
-   "ts": 61.176,
-   "python": 61.2,
+   "ts": 61.395,
+   "python": 61.4,
    "tol": 1.5,
    "ok": true
   },
   {
    "check": "baseline: MEX growth median 4q",
-   "ts": 1.782,
-   "python": 1.81,
+   "ts": 1.537,
+   "python": 1.56,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: TUR P(stress 5y)",
-   "ts": 0.046,
-   "python": 0.046,
+   "ts": 0.048,
+   "python": 0.048,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "baseline: TUR P(recession 2y)",
-   "ts": 0.346,
-   "python": 0.35,
+   "ts": 0.361,
+   "python": 0.365,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "baseline: TUR debt median 10y",
-   "ts": 50.907,
-   "python": 51,
+   "ts": 51.257,
+   "python": 51.3,
    "tol": 1.5,
    "ok": true
   },
   {
    "check": "baseline: TUR growth median 4q",
-   "ts": 2.007,
-   "python": 2.01,
+   "ts": 1.832,
+   "python": 1.85,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: ZAF P(stress 5y)",
-   "ts": 0.083,
+   "ts": 0.082,
    "python": 0.083,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "baseline: ZAF P(recession 2y)",
-   "ts": 0.497,
-   "python": 0.501,
+   "ts": 0.555,
+   "python": 0.56,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "baseline: ZAF debt median 10y",
-   "ts": 92.881,
-   "python": 92.7,
-   "tol": 1.854,
+   "ts": 93.08,
+   "python": 92.9,
+   "tol": 1.858,
    "ok": true
   },
   {
    "check": "baseline: ZAF growth median 4q",
-   "ts": 1.222,
-   "python": 1.25,
+   "ts": 0.997,
+   "python": 1.03,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "baseline: SVK P(stress 5y)",
-   "ts": 0.124,
-   "python": 0.118,
+   "ts": 0.126,
+   "python": 0.121,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "baseline: SVK P(recession 2y)",
-   "ts": 0.105,
-   "python": 0.102,
+   "ts": 0.121,
+   "python": 0.119,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "baseline: SVK debt median 10y",
-   "ts": 85.391,
+   "ts": 85.426,
    "python": 85.4,
    "tol": 1.708,
    "ok": true
   },
   {
    "check": "baseline: SVK growth median 4q",
-   "ts": 2.678,
-   "python": 2.68,
+   "ts": 2.521,
+   "python": 2.53,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "global_risk_off: world growth median t=4",
-   "ts": 0.357,
-   "python": 0.377,
+   "ts": 0.38,
+   "python": 0.4,
    "tol": 0.06,
    "ok": true
   },
   {
    "check": "global_risk_off: world growth 5% t=4",
-   "ts": -0.79,
-   "python": -0.737,
+   "ts": -0.768,
+   "python": -0.713,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "global_risk_off: world growth 95% t=4",
-   "ts": 1.412,
-   "python": 1.417,
+   "ts": 1.435,
+   "python": 1.442,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "global_risk_off: world growth median t=8",
-   "ts": 2.585,
-   "python": 2.575,
+   "ts": 2.57,
+   "python": 2.559,
    "tol": 0.06,
    "ok": true
   },
   {
    "check": "global_risk_off: world growth 5% t=8",
-   "ts": 0.891,
-   "python": 0.849,
+   "ts": 0.868,
+   "python": 0.819,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "global_risk_off: world growth 95% t=8",
-   "ts": 4.113,
-   "python": 4.09,
+   "ts": 4.094,
+   "python": 4.079,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "global_risk_off: world growth median t=20",
-   "ts": 3.192,
+   "ts": 3.19,
    "python": 3.145,
    "tol": 0.06,
    "ok": true
   },
   {
    "check": "global_risk_off: world growth 5% t=20",
-   "ts": 1.399,
-   "python": 1.364,
+   "ts": 1.393,
+   "python": 1.367,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "global_risk_off: world growth 95% t=20",
-   "ts": 4.802,
-   "python": 4.79,
+   "ts": 4.804,
+   "python": 4.786,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "global_risk_off: world growth median t=40",
-   "ts": 2.788,
-   "python": 2.784,
+   "ts": 2.79,
+   "python": 2.785,
    "tol": 0.06,
    "ok": true
   },
   {
    "check": "global_risk_off: world growth 5% t=40",
-   "ts": 0.952,
-   "python": 0.889,
+   "ts": 0.958,
+   "python": 0.893,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "global_risk_off: world growth 95% t=40",
-   "ts": 4.476,
-   "python": 4.489,
+   "ts": 4.48,
+   "python": 4.491,
    "tol": 0.12,
    "ok": true
   },
@@ -712,15 +712,15 @@
   },
   {
    "check": "global_risk_off: stress share mean t=8",
-   "ts": 0.048,
-   "python": 0.048,
+   "ts": 0.049,
+   "python": 0.049,
    "tol": 0.012,
    "ok": true
   },
   {
    "check": "global_risk_off: stress share mean t=20",
    "ts": 0.027,
-   "python": 0.026,
+   "python": 0.027,
    "tol": 0.012,
    "ok": true
   },
@@ -733,44 +733,44 @@
   },
   {
    "check": "global_risk_off: world level effect median t=4",
-   "ts": -2.043,
-   "python": -2.043,
-   "tol": 0.163,
+   "ts": -1.804,
+   "python": -1.805,
+   "tol": 0.144,
    "ok": true
   },
   {
    "check": "global_risk_off: world level effect 5% t=4",
-   "ts": -2.965,
-   "python": -2.958,
-   "tol": 0.355,
+   "ts": -2.756,
+   "python": -2.757,
+   "tol": 0.331,
    "ok": true
   },
   {
    "check": "global_risk_off: world level effect median t=8",
-   "ts": -2.173,
-   "python": -2.168,
-   "tol": 0.173,
+   "ts": -1.897,
+   "python": -1.895,
+   "tol": 0.152,
    "ok": true
   },
   {
    "check": "global_risk_off: world level effect 5% t=8",
-   "ts": -3.787,
-   "python": -3.783,
-   "tol": 0.454,
+   "ts": -3.541,
+   "python": -3.536,
+   "tol": 0.424,
    "ok": true
   },
   {
    "check": "global_risk_off: world level effect median t=20",
-   "ts": -0.631,
-   "python": -0.622,
+   "ts": -0.552,
+   "python": -0.543,
    "tol": 0.05,
    "ok": true
   },
   {
    "check": "global_risk_off: world level effect 5% t=20",
-   "ts": -2.382,
-   "python": -2.402,
-   "tol": 0.288,
+   "ts": -2.296,
+   "python": -2.294,
+   "tol": 0.275,
    "ok": true
   },
   {
@@ -782,84 +782,84 @@
   },
   {
    "check": "global_risk_off: USA P(recession 2y)",
-   "ts": 0.89,
+   "ts": 0.889,
    "python": 0.892,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "global_risk_off: USA debt median 10y",
-   "ts": 149.548,
+   "ts": 149.526,
    "python": 149.7,
    "tol": 2.994,
    "ok": true
   },
   {
    "check": "global_risk_off: USA growth median 4q",
-   "ts": -0.607,
+   "ts": -0.603,
    "python": -0.59,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "global_risk_off: DEU P(stress 5y)",
-   "ts": 0.105,
-   "python": 0.108,
+   "ts": 0.106,
+   "python": 0.109,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "global_risk_off: DEU P(recession 2y)",
-   "ts": 0.97,
-   "python": 0.972,
+   "ts": 0.969,
+   "python": 0.97,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "global_risk_off: DEU debt median 10y",
-   "ts": 87.209,
+   "ts": 87.253,
    "python": 87.3,
    "tol": 1.746,
    "ok": true
   },
   {
    "check": "global_risk_off: DEU growth median 4q",
-   "ts": -0.866,
-   "python": -0.87,
+   "ts": -0.837,
+   "python": -0.84,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "global_risk_off: FRA P(stress 5y)",
-   "ts": 0.099,
-   "python": 0.093,
+   "ts": 0.1,
+   "python": 0.094,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "global_risk_off: FRA P(recession 2y)",
-   "ts": 0.962,
-   "python": 0.963,
+   "ts": 0.959,
+   "python": 0.96,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "global_risk_off: FRA debt median 10y",
-   "ts": 130.541,
+   "ts": 130.561,
    "python": 130.5,
    "tol": 2.61,
    "ok": true
   },
   {
    "check": "global_risk_off: FRA growth median 4q",
-   "ts": -0.585,
-   "python": -0.56,
+   "ts": -0.555,
+   "python": -0.53,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "global_risk_off: ITA P(stress 5y)",
-   "ts": 0.135,
+   "ts": 0.136,
    "python": 0.126,
    "tol": 0.025,
    "ok": true
@@ -867,49 +867,49 @@
   {
    "check": "global_risk_off: ITA P(recession 2y)",
    "ts": 0.996,
-   "python": 0.995,
+   "python": 0.994,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "global_risk_off: ITA debt median 10y",
-   "ts": 138.814,
+   "ts": 138.81,
    "python": 138.9,
    "tol": 2.778,
    "ok": true
   },
   {
    "check": "global_risk_off: ITA growth median 4q",
-   "ts": -1.283,
-   "python": -1.28,
+   "ts": -1.253,
+   "python": -1.25,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "global_risk_off: ESP P(stress 5y)",
-   "ts": 0.141,
-   "python": 0.138,
+   "ts": 0.142,
+   "python": 0.139,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "global_risk_off: ESP P(recession 2y)",
-   "ts": 0.862,
-   "python": 0.861,
+   "ts": 0.854,
+   "python": 0.855,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "global_risk_off: ESP debt median 10y",
-   "ts": 97.176,
+   "ts": 97.212,
    "python": 97,
    "tol": 1.94,
    "ok": true
   },
   {
    "check": "global_risk_off: ESP growth median 4q",
-   "ts": -0.552,
-   "python": -0.54,
+   "ts": -0.521,
+   "python": -0.51,
    "tol": 0.12,
    "ok": true
   },
@@ -922,29 +922,29 @@
   },
   {
    "check": "global_risk_off: GBR P(recession 2y)",
-   "ts": 0.917,
-   "python": 0.914,
+   "ts": 0.915,
+   "python": 0.912,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "global_risk_off: GBR debt median 10y",
-   "ts": 97.195,
+   "ts": 97.199,
    "python": 97.2,
    "tol": 1.944,
    "ok": true
   },
   {
    "check": "global_risk_off: GBR growth median 4q",
-   "ts": -0.531,
-   "python": -0.54,
+   "ts": -0.517,
+   "python": -0.53,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "global_risk_off: JPN P(stress 5y)",
-   "ts": 0.223,
-   "python": 0.219,
+   "ts": 0.225,
+   "python": 0.221,
    "tol": 0.025,
    "ok": true
   },
@@ -957,15 +957,15 @@
   },
   {
    "check": "global_risk_off: JPN debt median 10y",
-   "ts": 216.12,
-   "python": 216,
-   "tol": 4.32,
+   "ts": 215.949,
+   "python": 215.8,
+   "tol": 4.316,
    "ok": true
   },
   {
    "check": "global_risk_off: JPN growth median 4q",
-   "ts": -1.776,
-   "python": -1.77,
+   "ts": -1.738,
+   "python": -1.73,
    "tol": 0.12,
    "ok": true
   },
@@ -978,161 +978,161 @@
   },
   {
    "check": "global_risk_off: CAN P(recession 2y)",
-   "ts": 0.432,
-   "python": 0.437,
+   "ts": 0.439,
+   "python": 0.447,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "global_risk_off: CAN debt median 10y",
-   "ts": 127.129,
+   "ts": 127.126,
    "python": 127.2,
    "tol": 2.544,
    "ok": true
   },
   {
    "check": "global_risk_off: CAN growth median 4q",
-   "ts": 0.84,
-   "python": 0.87,
+   "ts": 0.82,
+   "python": 0.85,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "global_risk_off: KOR P(stress 5y)",
-   "ts": 0.098,
-   "python": 0.099,
+   "ts": 0.099,
+   "python": 0.1,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "global_risk_off: KOR P(recession 2y)",
-   "ts": 0.855,
-   "python": 0.856,
+   "ts": 0.843,
+   "python": 0.843,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "global_risk_off: KOR debt median 10y",
-   "ts": 49.208,
+   "ts": 49.229,
    "python": 49.3,
    "tol": 1.5,
    "ok": true
   },
   {
    "check": "global_risk_off: KOR growth median 4q",
-   "ts": -0.62,
-   "python": -0.61,
+   "ts": -0.575,
+   "python": -0.57,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "global_risk_off: AUS P(stress 5y)",
-   "ts": 0.126,
-   "python": 0.118,
+   "ts": 0.127,
+   "python": 0.119,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "global_risk_off: AUS P(recession 2y)",
-   "ts": 0.763,
-   "python": 0.769,
+   "ts": 0.764,
+   "python": 0.77,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "global_risk_off: AUS debt median 10y",
-   "ts": 61.404,
+   "ts": 61.446,
    "python": 61.5,
    "tol": 1.5,
    "ok": true
   },
   {
    "check": "global_risk_off: AUS growth median 4q",
-   "ts": -0.182,
+   "ts": -0.185,
    "python": -0.17,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "global_risk_off: CHN P(stress 5y)",
-   "ts": 0.108,
-   "python": 0.104,
+   "ts": 0.11,
+   "python": 0.106,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "global_risk_off: CHN P(recession 2y)",
-   "ts": 0.39,
-   "python": 0.387,
+   "ts": 0.384,
+   "python": 0.379,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "global_risk_off: CHN debt median 10y",
-   "ts": 134.315,
+   "ts": 134.273,
    "python": 134.4,
    "tol": 2.688,
    "ok": true
   },
   {
    "check": "global_risk_off: CHN growth median 4q",
-   "ts": 0.621,
-   "python": 0.64,
+   "ts": 0.651,
+   "python": 0.67,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "global_risk_off: IND P(stress 5y)",
-   "ts": 0.156,
-   "python": 0.148,
+   "ts": 0.157,
+   "python": 0.15,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "global_risk_off: IND P(recession 2y)",
-   "ts": 0.011,
+   "ts": 0.012,
    "python": 0.012,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "global_risk_off: IND debt median 10y",
-   "ts": 87.799,
-   "python": 87.9,
-   "tol": 1.758,
+   "ts": 87.909,
+   "python": 88,
+   "tol": 1.76,
    "ok": true
   },
   {
    "check": "global_risk_off: IND growth median 4q",
-   "ts": 4.589,
-   "python": 4.59,
+   "ts": 4.627,
+   "python": 4.63,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "global_risk_off: BRA P(stress 5y)",
-   "ts": 0.153,
-   "python": 0.151,
+   "ts": 0.155,
+   "python": 0.152,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "global_risk_off: BRA P(recession 2y)",
-   "ts": 0.945,
+   "ts": 0.946,
    "python": 0.943,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "global_risk_off: BRA debt median 10y",
-   "ts": 125.198,
-   "python": 125.2,
-   "tol": 2.504,
+   "ts": 125.281,
+   "python": 125.3,
+   "tol": 2.506,
    "ok": true
   },
   {
    "check": "global_risk_off: BRA growth median 4q",
-   "ts": -1.182,
+   "ts": -1.185,
    "python": -1.15,
    "tol": 0.12,
    "ok": true
@@ -1153,43 +1153,43 @@
   },
   {
    "check": "global_risk_off: MEX debt median 10y",
-   "ts": 62.76,
+   "ts": 62.816,
    "python": 62.8,
    "tol": 1.5,
    "ok": true
   },
   {
    "check": "global_risk_off: MEX growth median 4q",
-   "ts": -0.31,
+   "ts": -0.306,
    "python": -0.28,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "global_risk_off: TUR P(stress 5y)",
-   "ts": 0.087,
-   "python": 0.084,
+   "ts": 0.088,
+   "python": 0.085,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "global_risk_off: TUR P(recession 2y)",
-   "ts": 0.696,
-   "python": 0.693,
+   "ts": 0.68,
+   "python": 0.678,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "global_risk_off: TUR debt median 10y",
-   "ts": 53.585,
+   "ts": 53.651,
    "python": 53.6,
    "tol": 1.5,
    "ok": true
   },
   {
    "check": "global_risk_off: TUR growth median 4q",
-   "ts": 0.052,
-   "python": 0.07,
+   "ts": 0.113,
+   "python": 0.13,
    "tol": 0.12,
    "ok": true
   },
@@ -1202,176 +1202,176 @@
   },
   {
    "check": "global_risk_off: ZAF P(recession 2y)",
-   "ts": 0.963,
-   "python": 0.962,
+   "ts": 0.961,
+   "python": 0.961,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "global_risk_off: ZAF debt median 10y",
-   "ts": 94.19,
-   "python": 94.1,
-   "tol": 1.882,
+   "ts": 94.263,
+   "python": 94.2,
+   "tol": 1.884,
    "ok": true
   },
   {
    "check": "global_risk_off: ZAF growth median 4q",
-   "ts": -0.873,
-   "python": -0.87,
+   "ts": -0.85,
+   "python": -0.85,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "global_risk_off: SVK P(stress 5y)",
-   "ts": 0.181,
-   "python": 0.174,
+   "ts": 0.182,
+   "python": 0.176,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "global_risk_off: SVK P(recession 2y)",
-   "ts": 0.403,
-   "python": 0.4,
+   "ts": 0.395,
+   "python": 0.39,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "global_risk_off: SVK debt median 10y",
-   "ts": 85.573,
+   "ts": 85.612,
    "python": 85.6,
    "tol": 1.712,
    "ok": true
   },
   {
    "check": "global_risk_off: SVK growth median 4q",
-   "ts": 1.019,
-   "python": 1.03,
+   "ts": 1.054,
+   "python": 1.07,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: world growth median t=4",
-   "ts": 2.141,
-   "python": 2.142,
+   "ts": 1.924,
+   "python": 1.928,
    "tol": 0.06,
    "ok": true
   },
   {
    "check": "oil_supply_shock: world growth 5% t=4",
-   "ts": 0.785,
-   "python": 0.841,
+   "ts": 0.554,
+   "python": 0.612,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: world growth 95% t=4",
-   "ts": 3.412,
-   "python": 3.412,
+   "ts": 3.223,
+   "python": 3.234,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: world growth median t=8",
-   "ts": 2.385,
-   "python": 2.372,
+   "ts": 2.336,
+   "python": 2.32,
    "tol": 0.06,
    "ok": true
   },
   {
    "check": "oil_supply_shock: world growth 5% t=8",
-   "ts": 0.792,
-   "python": 0.743,
+   "ts": 0.69,
+   "python": 0.66,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: world growth 95% t=8",
-   "ts": 3.887,
-   "python": 3.868,
+   "ts": 3.851,
+   "python": 3.834,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: world growth median t=20",
-   "ts": 2.937,
-   "python": 2.899,
+   "ts": 2.996,
+   "python": 2.957,
    "tol": 0.06,
    "ok": true
   },
   {
    "check": "oil_supply_shock: world growth 5% t=20",
-   "ts": 1.094,
-   "python": 1.075,
+   "ts": 1.161,
+   "python": 1.133,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: world growth 95% t=20",
-   "ts": 4.564,
-   "python": 4.53,
+   "ts": 4.63,
+   "python": 4.58,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: world growth median t=40",
-   "ts": 2.689,
-   "python": 2.699,
+   "ts": 2.707,
+   "python": 2.713,
    "tol": 0.06,
    "ok": true
   },
   {
    "check": "oil_supply_shock: world growth 5% t=40",
-   "ts": 0.714,
-   "python": 0.664,
+   "ts": 0.743,
+   "python": 0.705,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: world growth 95% t=40",
-   "ts": 4.414,
-   "python": 4.439,
+   "ts": 4.416,
+   "python": 4.441,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: G median t=1",
-   "ts": -0.047,
-   "python": -0.05,
+   "ts": 0.357,
+   "python": 0.354,
    "tol": 0.05,
    "ok": true
   },
   {
    "check": "oil_supply_shock: G median t=2",
-   "ts": -0.03,
-   "python": -0.032,
+   "ts": 0.297,
+   "python": 0.294,
    "tol": 0.05,
    "ok": true
   },
   {
    "check": "oil_supply_shock: G median t=4",
-   "ts": -0.01,
-   "python": -0.025,
+   "ts": 0.212,
+   "python": 0.198,
    "tol": 0.05,
    "ok": true
   },
   {
    "check": "oil_supply_shock: stress share mean t=8",
-   "ts": 0.021,
-   "python": 0.022,
+   "ts": 0.025,
+   "python": 0.025,
    "tol": 0.012,
    "ok": true
   },
   {
    "check": "oil_supply_shock: stress share mean t=20",
-   "ts": 0.032,
-   "python": 0.031,
+   "ts": 0.03,
+   "python": 0.03,
    "tol": 0.012,
    "ok": true
   },
   {
    "check": "oil_supply_shock: stress share mean t=40",
-   "ts": 0.054,
-   "python": 0.052,
+   "ts": 0.05,
+   "python": 0.049,
    "tol": 0.012,
    "ok": true
   },
@@ -1384,64 +1384,64 @@
   },
   {
    "check": "oil_supply_shock: world level effect 5% t=4",
-   "ts": -0.288,
-   "python": -0.288,
+   "ts": -0.293,
+   "python": -0.293,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: world level effect median t=8",
-   "ts": -0.594,
-   "python": -0.599,
+   "ts": -0.6,
+   "python": -0.604,
    "tol": 0.05,
    "ok": true
   },
   {
    "check": "oil_supply_shock: world level effect 5% t=8",
-   "ts": -0.85,
-   "python": -0.848,
+   "ts": -0.871,
+   "python": -0.868,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: world level effect median t=20",
-   "ts": 0.067,
-   "python": 0.07,
+   "ts": 0.056,
+   "python": 0.058,
    "tol": 0.05,
    "ok": true
   },
   {
    "check": "oil_supply_shock: world level effect 5% t=20",
-   "ts": -0.171,
-   "python": -0.187,
+   "ts": -0.26,
+   "python": -0.248,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: USA P(stress 5y)",
-   "ts": 0.068,
+   "ts": 0.07,
    "python": 0.071,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "oil_supply_shock: USA P(recession 2y)",
-   "ts": 0.368,
-   "python": 0.365,
+   "ts": 0.429,
+   "python": 0.428,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "oil_supply_shock: USA debt median 10y",
-   "ts": 152.601,
-   "python": 152.8,
-   "tol": 3.056,
+   "ts": 152.315,
+   "python": 152.5,
+   "tol": 3.05,
    "ok": true
   },
   {
    "check": "oil_supply_shock: USA growth median 4q",
-   "ts": 1.293,
-   "python": 1.3,
+   "ts": 1.072,
+   "python": 1.08,
    "tol": 0.12,
    "ok": true
   },
@@ -1454,162 +1454,162 @@
   },
   {
    "check": "oil_supply_shock: DEU P(recession 2y)",
-   "ts": 0.755,
-   "python": 0.758,
+   "ts": 0.796,
+   "python": 0.802,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "oil_supply_shock: DEU debt median 10y",
-   "ts": 87.854,
+   "ts": 87.855,
    "python": 87.9,
    "tol": 1.758,
    "ok": true
   },
   {
    "check": "oil_supply_shock: DEU growth median 4q",
-   "ts": 0.418,
-   "python": 0.41,
+   "ts": 0.253,
+   "python": 0.25,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: FRA P(stress 5y)",
-   "ts": 0.068,
-   "python": 0.066,
+   "ts": 0.071,
+   "python": 0.067,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "oil_supply_shock: FRA P(recession 2y)",
-   "ts": 0.692,
-   "python": 0.684,
+   "ts": 0.74,
+   "python": 0.735,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "oil_supply_shock: FRA debt median 10y",
-   "ts": 130.843,
+   "ts": 130.909,
    "python": 130.9,
    "tol": 2.618,
    "ok": true
   },
   {
    "check": "oil_supply_shock: FRA growth median 4q",
-   "ts": 0.685,
-   "python": 0.7,
+   "ts": 0.525,
+   "python": 0.54,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: ITA P(stress 5y)",
-   "ts": 0.094,
-   "python": 0.09,
+   "ts": 0.095,
+   "python": 0.092,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "oil_supply_shock: ITA P(recession 2y)",
-   "ts": 0.883,
-   "python": 0.881,
+   "ts": 0.911,
+   "python": 0.908,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "oil_supply_shock: ITA debt median 10y",
-   "ts": 138.909,
+   "ts": 138.929,
    "python": 138.9,
    "tol": 2.778,
    "ok": true
   },
   {
    "check": "oil_supply_shock: ITA growth median 4q",
-   "ts": -0.008,
-   "python": -0.01,
+   "ts": -0.171,
+   "python": -0.17,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: ESP P(stress 5y)",
-   "ts": 0.1,
-   "python": 0.096,
+   "ts": 0.101,
+   "python": 0.097,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "oil_supply_shock: ESP P(recession 2y)",
-   "ts": 0.497,
-   "python": 0.498,
+   "ts": 0.552,
+   "python": 0.554,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "oil_supply_shock: ESP debt median 10y",
-   "ts": 96.974,
-   "python": 96.8,
-   "tol": 1.936,
-   "ok": true
-  },
-  {
-   "check": "oil_supply_shock: ESP growth median 4q",
-   "ts": 0.73,
-   "python": 0.73,
-   "tol": 0.12,
-   "ok": true
-  },
-  {
-   "check": "oil_supply_shock: GBR P(stress 5y)",
-   "ts": 0.05,
-   "python": 0.049,
-   "tol": 0.025,
-   "ok": true
-  },
-  {
-   "check": "oil_supply_shock: GBR P(recession 2y)",
-   "ts": 0.511,
-   "python": 0.497,
-   "tol": 0.03,
-   "ok": true
-  },
-  {
-   "check": "oil_supply_shock: GBR debt median 10y",
-   "ts": 96.834,
+   "ts": 97.064,
    "python": 96.9,
    "tol": 1.938,
    "ok": true
   },
   {
+   "check": "oil_supply_shock: ESP growth median 4q",
+   "ts": 0.562,
+   "python": 0.56,
+   "tol": 0.12,
+   "ok": true
+  },
+  {
+   "check": "oil_supply_shock: GBR P(stress 5y)",
+   "ts": 0.051,
+   "python": 0.051,
+   "tol": 0.025,
+   "ok": true
+  },
+  {
+   "check": "oil_supply_shock: GBR P(recession 2y)",
+   "ts": 0.567,
+   "python": 0.554,
+   "tol": 0.03,
+   "ok": true
+  },
+  {
+   "check": "oil_supply_shock: GBR debt median 10y",
+   "ts": 96.96,
+   "python": 97,
+   "tol": 1.94,
+   "ok": true
+  },
+  {
    "check": "oil_supply_shock: GBR growth median 4q",
-   "ts": 0.946,
-   "python": 0.94,
+   "ts": 0.768,
+   "python": 0.76,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: JPN P(stress 5y)",
-   "ts": 0.155,
-   "python": 0.148,
+   "ts": 0.158,
+   "python": 0.154,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "oil_supply_shock: JPN P(recession 2y)",
-   "ts": 0.916,
-   "python": 0.911,
+   "ts": 0.94,
+   "python": 0.938,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "oil_supply_shock: JPN debt median 10y",
-   "ts": 218.174,
-   "python": 218.1,
-   "tol": 4.362,
+   "ts": 217.911,
+   "python": 217.8,
+   "tol": 4.356,
    "ok": true
   },
   {
    "check": "oil_supply_shock: JPN growth median 4q",
-   "ts": -0.2,
-   "python": -0.18,
+   "ts": -0.397,
+   "python": -0.37,
    "tol": 0.12,
    "ok": true
   },
@@ -1622,400 +1622,400 @@
   },
   {
    "check": "oil_supply_shock: CAN P(recession 2y)",
-   "ts": 0.187,
-   "python": 0.192,
+   "ts": 0.21,
+   "python": 0.219,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "oil_supply_shock: CAN debt median 10y",
-   "ts": 127.559,
+   "ts": 127.556,
    "python": 127.6,
    "tol": 2.552,
    "ok": true
   },
   {
    "check": "oil_supply_shock: CAN growth median 4q",
-   "ts": 2.778,
-   "python": 2.8,
+   "ts": 2.559,
+   "python": 2.59,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: KOR P(stress 5y)",
    "ts": 0.067,
-   "python": 0.068,
+   "python": 0.07,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "oil_supply_shock: KOR P(recession 2y)",
-   "ts": 0.511,
-   "python": 0.508,
+   "ts": 0.562,
+   "python": 0.566,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "oil_supply_shock: KOR debt median 10y",
-   "ts": 48.468,
-   "python": 48.6,
+   "ts": 48.61,
+   "python": 48.7,
    "tol": 1.5,
    "ok": true
   },
   {
    "check": "oil_supply_shock: KOR growth median 4q",
-   "ts": 0.479,
-   "python": 0.48,
+   "ts": 0.331,
+   "python": 0.33,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: AUS P(stress 5y)",
-   "ts": 0.087,
-   "python": 0.083,
+   "ts": 0.09,
+   "python": 0.086,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "oil_supply_shock: AUS P(recession 2y)",
-   "ts": 0.278,
-   "python": 0.278,
+   "ts": 0.321,
+   "python": 0.325,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "oil_supply_shock: AUS debt median 10y",
-   "ts": 60.778,
-   "python": 60.9,
+   "ts": 60.939,
+   "python": 61,
    "tol": 1.5,
    "ok": true
   },
   {
    "check": "oil_supply_shock: AUS growth median 4q",
-   "ts": 1.566,
-   "python": 1.58,
+   "ts": 1.365,
+   "python": 1.37,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: CHN P(stress 5y)",
-   "ts": 0.08,
-   "python": 0.078,
+   "ts": 0.083,
+   "python": 0.081,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "oil_supply_shock: CHN P(recession 2y)",
-   "ts": 0.112,
-   "python": 0.115,
+   "ts": 0.136,
+   "python": 0.138,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "oil_supply_shock: CHN debt median 10y",
-   "ts": 134.521,
+   "ts": 134.526,
    "python": 134.7,
    "tol": 2.694,
    "ok": true
   },
   {
    "check": "oil_supply_shock: CHN growth median 4q",
-   "ts": 2.506,
-   "python": 2.53,
+   "ts": 2.267,
+   "python": 2.29,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: IND P(stress 5y)",
-   "ts": 0.119,
-   "python": 0.11,
+   "ts": 0.121,
+   "python": 0.113,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "oil_supply_shock: IND P(recession 2y)",
-   "ts": 0.002,
-   "python": 0.003,
+   "ts": 0.003,
+   "python": 0.004,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "oil_supply_shock: IND debt median 10y",
-   "ts": 87.754,
-   "python": 87.8,
-   "tol": 1.756,
+   "ts": 87.818,
+   "python": 87.9,
+   "tol": 1.758,
    "ok": true
   },
   {
    "check": "oil_supply_shock: IND growth median 4q",
-   "ts": 6.193,
-   "python": 6.2,
+   "ts": 5.986,
+   "python": 5.99,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: BRA P(stress 5y)",
-   "ts": 0.105,
-   "python": 0.112,
+   "ts": 0.106,
+   "python": 0.113,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "oil_supply_shock: BRA P(recession 2y)",
-   "ts": 0.445,
-   "python": 0.443,
+   "ts": 0.513,
+   "python": 0.507,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "oil_supply_shock: BRA debt median 10y",
-   "ts": 125.269,
+   "ts": 125.325,
    "python": 125.4,
    "tol": 2.508,
    "ok": true
   },
   {
    "check": "oil_supply_shock: BRA growth median 4q",
-   "ts": 1.008,
-   "python": 1.03,
+   "ts": 0.749,
+   "python": 0.77,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: MEX P(stress 5y)",
-   "ts": 0.114,
-   "python": 0.115,
+   "ts": 0.113,
+   "python": 0.114,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "oil_supply_shock: MEX P(recession 2y)",
-   "ts": 0.406,
-   "python": 0.409,
+   "ts": 0.45,
+   "python": 0.454,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "oil_supply_shock: MEX debt median 10y",
-   "ts": 61.337,
-   "python": 61.3,
+   "ts": 61.573,
+   "python": 61.6,
    "tol": 1.5,
    "ok": true
   },
   {
    "check": "oil_supply_shock: MEX growth median 4q",
-   "ts": 1.718,
-   "python": 1.75,
+   "ts": 1.48,
+   "python": 1.51,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: TUR P(stress 5y)",
-   "ts": 0.06,
-   "python": 0.06,
+   "ts": 0.062,
+   "python": 0.062,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "oil_supply_shock: TUR P(recession 2y)",
-   "ts": 0.412,
-   "python": 0.416,
+   "ts": 0.425,
+   "python": 0.426,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "oil_supply_shock: TUR debt median 10y",
-   "ts": 52.851,
-   "python": 52.9,
+   "ts": 53.216,
+   "python": 53.3,
    "tol": 1.5,
    "ok": true
   },
   {
    "check": "oil_supply_shock: TUR growth median 4q",
-   "ts": 2.183,
-   "python": 2.19,
+   "ts": 2.007,
+   "python": 2.03,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: ZAF P(stress 5y)",
-   "ts": 0.078,
-   "python": 0.078,
+   "ts": 0.077,
+   "python": 0.079,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "oil_supply_shock: ZAF P(recession 2y)",
-   "ts": 0.623,
-   "python": 0.623,
+   "ts": 0.678,
+   "python": 0.679,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "oil_supply_shock: ZAF debt median 10y",
-   "ts": 93.102,
-   "python": 93,
-   "tol": 1.86,
+   "ts": 93.314,
+   "python": 93.2,
+   "tol": 1.864,
    "ok": true
   },
   {
    "check": "oil_supply_shock: ZAF growth median 4q",
-   "ts": 0.934,
-   "python": 0.96,
+   "ts": 0.71,
+   "python": 0.74,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "oil_supply_shock: SVK P(stress 5y)",
-   "ts": 0.117,
-   "python": 0.111,
+   "ts": 0.12,
+   "python": 0.114,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "oil_supply_shock: SVK P(recession 2y)",
-   "ts": 0.191,
-   "python": 0.185,
+   "ts": 0.22,
+   "python": 0.212,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "oil_supply_shock: SVK debt median 10y",
-   "ts": 85.651,
-   "python": 85.6,
-   "tol": 1.712,
+   "ts": 85.699,
+   "python": 85.7,
+   "tol": 1.714,
    "ok": true
   },
   {
    "check": "oil_supply_shock: SVK growth median 4q",
-   "ts": 2.241,
-   "python": 2.25,
+   "ts": 2.08,
+   "python": 2.09,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: world growth median t=4",
-   "ts": 2.367,
-   "python": 2.366,
+   "ts": 2.152,
+   "python": 2.154,
    "tol": 0.06,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: world growth 5% t=4",
-   "ts": 1.015,
-   "python": 1.073,
+   "ts": 0.788,
+   "python": 0.845,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: world growth 95% t=4",
-   "ts": 3.636,
-   "python": 3.636,
+   "ts": 3.448,
+   "python": 3.458,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: world growth median t=8",
-   "ts": 2.698,
-   "python": 2.691,
+   "ts": 2.653,
+   "python": 2.646,
    "tol": 0.06,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: world growth 5% t=8",
-   "ts": 1.126,
-   "python": 1.088,
+   "ts": 1.055,
+   "python": 1.02,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: world growth 95% t=8",
-   "ts": 4.185,
-   "python": 4.165,
+   "ts": 4.163,
+   "python": 4.144,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: world growth median t=20",
-   "ts": 2.764,
-   "python": 2.725,
+   "ts": 2.821,
+   "python": 2.785,
    "tol": 0.06,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: world growth 5% t=20",
-   "ts": 0.898,
-   "python": 0.863,
+   "ts": 0.964,
+   "python": 0.921,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: world growth 95% t=20",
-   "ts": 4.397,
-   "python": 4.361,
+   "ts": 4.456,
+   "python": 4.418,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: world growth median t=40",
-   "ts": 2.712,
-   "python": 2.717,
+   "ts": 2.725,
+   "python": 2.73,
    "tol": 0.06,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: world growth 5% t=40",
-   "ts": 0.727,
-   "python": 0.688,
+   "ts": 0.781,
+   "python": 0.714,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: world growth 95% t=40",
-   "ts": 4.433,
-   "python": 4.457,
+   "ts": 4.435,
+   "python": 4.464,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: G median t=1",
-   "ts": -0.047,
-   "python": -0.05,
+   "ts": 0.357,
+   "python": 0.354,
    "tol": 0.05,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: G median t=2",
-   "ts": -0.03,
-   "python": -0.032,
+   "ts": 0.297,
+   "python": 0.294,
    "tol": 0.05,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: G median t=4",
-   "ts": -0.011,
-   "python": -0.025,
+   "ts": 0.211,
+   "python": 0.198,
    "tol": 0.05,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: stress share mean t=8",
-   "ts": 0.019,
-   "python": 0.019,
+   "ts": 0.021,
+   "python": 0.021,
    "tol": 0.012,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: stress share mean t=20",
-   "ts": 0.038,
-   "python": 0.037,
+   "ts": 0.036,
+   "python": 0.035,
    "tol": 0.012,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: stress share mean t=40",
-   "ts": 0.054,
-   "python": 0.052,
+   "ts": 0.05,
+   "python": 0.049,
    "tol": 0.012,
    "ok": true
   },
@@ -2036,14 +2036,14 @@
   {
    "check": "us_higher_for_longer: world level effect median t=8",
    "ts": -0.074,
-   "python": -0.074,
+   "python": -0.075,
    "tol": 0.05,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: world level effect 5% t=8",
-   "ts": -0.12,
-   "python": -0.12,
+   "ts": -0.123,
+   "python": -0.123,
    "tol": 0.12,
    "ok": true
   },
@@ -2056,148 +2056,148 @@
   },
   {
    "check": "us_higher_for_longer: world level effect 5% t=20",
-   "ts": -0.079,
-   "python": -0.078,
+   "ts": -0.104,
+   "python": -0.102,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: USA P(stress 5y)",
-   "ts": 0.071,
+   "ts": 0.072,
    "python": 0.074,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: USA P(recession 2y)",
-   "ts": 0.339,
-   "python": 0.333,
+   "ts": 0.407,
+   "python": 0.397,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: USA debt median 10y",
-   "ts": 154.805,
-   "python": 155,
-   "tol": 3.1,
+   "ts": 154.429,
+   "python": 154.7,
+   "tol": 3.094,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: USA growth median 4q",
-   "ts": 1.159,
-   "python": 1.16,
+   "ts": 0.938,
+   "python": 0.94,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: DEU P(stress 5y)",
    "ts": 0.079,
-   "python": 0.084,
+   "python": 0.085,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: DEU P(recession 2y)",
-   "ts": 0.6,
-   "python": 0.607,
+   "ts": 0.649,
+   "python": 0.657,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: DEU debt median 10y",
-   "ts": 87.663,
+   "ts": 87.625,
    "python": 87.7,
    "tol": 1.754,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: DEU growth median 4q",
-   "ts": 0.789,
-   "python": 0.78,
+   "ts": 0.625,
+   "python": 0.62,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: FRA P(stress 5y)",
-   "ts": 0.076,
-   "python": 0.074,
+   "ts": 0.075,
+   "python": 0.073,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: FRA P(recession 2y)",
-   "ts": 0.527,
-   "python": 0.514,
+   "ts": 0.584,
+   "python": 0.57,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: FRA debt median 10y",
-   "ts": 130.662,
+   "ts": 130.657,
    "python": 130.6,
    "tol": 2.612,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: FRA growth median 4q",
-   "ts": 1.059,
-   "python": 1.07,
+   "ts": 0.9,
+   "python": 0.91,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: ITA P(stress 5y)",
    "ts": 0.103,
-   "python": 0.099,
+   "python": 0.1,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: ITA P(recession 2y)",
-   "ts": 0.767,
-   "python": 0.758,
+   "ts": 0.811,
+   "python": 0.801,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: ITA debt median 10y",
-   "ts": 138.7,
+   "ts": 138.654,
    "python": 138.7,
    "tol": 2.774,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: ITA growth median 4q",
-   "ts": 0.362,
-   "python": 0.37,
+   "ts": 0.202,
+   "python": 0.21,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: ESP P(stress 5y)",
    "ts": 0.108,
-   "python": 0.104,
+   "python": 0.105,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: ESP P(recession 2y)",
-   "ts": 0.324,
-   "python": 0.322,
+   "ts": 0.371,
+   "python": 0.374,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: ESP debt median 10y",
-   "ts": 96.829,
-   "python": 96.6,
-   "tol": 1.932,
+   "ts": 96.884,
+   "python": 96.7,
+   "tol": 1.934,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: ESP growth median 4q",
-   "ts": 1.107,
-   "python": 1.1,
+   "ts": 0.939,
+   "python": 0.94,
    "tol": 0.12,
    "ok": true
   },
@@ -2210,169 +2210,169 @@
   },
   {
    "check": "us_higher_for_longer: GBR P(recession 2y)",
-   "ts": 0.381,
-   "python": 0.374,
+   "ts": 0.438,
+   "python": 0.43,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: GBR debt median 10y",
-   "ts": 96.556,
-   "python": 96.6,
-   "tol": 1.932,
+   "ts": 96.62,
+   "python": 96.7,
+   "tol": 1.934,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: GBR growth median 4q",
-   "ts": 1.116,
-   "python": 1.11,
+   "ts": 0.936,
+   "python": 0.93,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: JPN P(stress 5y)",
-   "ts": 0.166,
-   "python": 0.155,
+   "ts": 0.167,
+   "python": 0.158,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: JPN P(recession 2y)",
-   "ts": 0.808,
-   "python": 0.802,
+   "ts": 0.856,
+   "python": 0.849,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: JPN debt median 10y",
-   "ts": 217.537,
-   "python": 217.4,
-   "tol": 4.348,
+   "ts": 217.195,
+   "python": 217,
+   "tol": 4.34,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: JPN growth median 4q",
-   "ts": 0.262,
-   "python": 0.28,
+   "ts": 0.061,
+   "python": 0.09,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: CAN P(stress 5y)",
-   "ts": 0.08,
-   "python": 0.079,
+   "ts": 0.077,
+   "python": 0.077,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: CAN P(recession 2y)",
-   "ts": 0.123,
-   "python": 0.125,
+   "ts": 0.147,
+   "python": 0.151,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: CAN debt median 10y",
-   "ts": 127.129,
-   "python": 127.2,
-   "tol": 2.544,
+   "ts": 127.082,
+   "python": 127.1,
+   "tol": 2.542,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: CAN growth median 4q",
-   "ts": 2.524,
-   "python": 2.54,
+   "ts": 2.302,
+   "python": 2.33,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: KOR P(stress 5y)",
    "ts": 0.075,
-   "python": 0.077,
+   "python": 0.079,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: KOR P(recession 2y)",
-   "ts": 0.292,
-   "python": 0.288,
+   "ts": 0.339,
+   "python": 0.337,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: KOR debt median 10y",
-   "ts": 48.226,
-   "python": 48.3,
+   "ts": 48.339,
+   "python": 48.5,
    "tol": 1.5,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: KOR growth median 4q",
-   "ts": 1.045,
-   "python": 1.05,
+   "ts": 0.897,
+   "python": 0.9,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: AUS P(stress 5y)",
-   "ts": 0.09,
+   "ts": 0.091,
    "python": 0.086,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: AUS P(recession 2y)",
-   "ts": 0.192,
-   "python": 0.194,
+   "ts": 0.235,
+   "python": 0.238,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: AUS debt median 10y",
-   "ts": 60.677,
-   "python": 60.8,
+   "ts": 60.789,
+   "python": 60.9,
    "tol": 1.5,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: AUS growth median 4q",
-   "ts": 1.558,
-   "python": 1.57,
+   "ts": 1.357,
+   "python": 1.36,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: CHN P(stress 5y)",
-   "ts": 0.09,
+   "ts": 0.088,
    "python": 0.085,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: CHN P(recession 2y)",
-   "ts": 0.059,
-   "python": 0.064,
+   "ts": 0.076,
+   "python": 0.078,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: CHN debt median 10y",
-   "ts": 134.061,
+   "ts": 134.052,
    "python": 134.2,
    "tol": 2.684,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: CHN growth median 4q",
-   "ts": 2.876,
-   "python": 2.9,
+   "ts": 2.639,
+   "python": 2.67,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: IND P(stress 5y)",
-   "ts": 0.132,
-   "python": 0.123,
+   "ts": 0.129,
+   "python": 0.12,
    "tol": 0.025,
    "ok": true
   },
@@ -2385,155 +2385,155 @@
   },
   {
    "check": "us_higher_for_longer: IND debt median 10y",
-   "ts": 87.883,
-   "python": 87.9,
-   "tol": 1.758,
+   "ts": 87.944,
+   "python": 88,
+   "tol": 1.76,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: IND growth median 4q",
-   "ts": 6.673,
-   "python": 6.68,
+   "ts": 6.467,
+   "python": 6.47,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: BRA P(stress 5y)",
-   "ts": 0.109,
-   "python": 0.114,
+   "ts": 0.107,
+   "python": 0.113,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: BRA P(recession 2y)",
-   "ts": 0.41,
-   "python": 0.402,
+   "ts": 0.482,
+   "python": 0.476,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: BRA debt median 10y",
-   "ts": 124.984,
-   "python": 125.1,
-   "tol": 2.502,
+   "ts": 125.049,
+   "python": 125.2,
+   "tol": 2.504,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: BRA growth median 4q",
-   "ts": 0.995,
-   "python": 1.01,
+   "ts": 0.741,
+   "python": 0.76,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: MEX P(stress 5y)",
-   "ts": 0.122,
-   "python": 0.12,
+   "ts": 0.117,
+   "python": 0.119,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: MEX P(recession 2y)",
-   "ts": 0.324,
-   "python": 0.326,
+   "ts": 0.371,
+   "python": 0.374,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: MEX debt median 10y",
-   "ts": 61.193,
-   "python": 61.2,
+   "ts": 61.42,
+   "python": 61.4,
    "tol": 1.5,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: MEX growth median 4q",
-   "ts": 1.776,
-   "python": 1.8,
+   "ts": 1.532,
+   "python": 1.56,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: TUR P(stress 5y)",
-   "ts": 0.046,
-   "python": 0.046,
+   "ts": 0.048,
+   "python": 0.048,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: TUR P(recession 2y)",
-   "ts": 0.348,
-   "python": 0.352,
+   "ts": 0.362,
+   "python": 0.366,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: TUR debt median 10y",
-   "ts": 50.922,
-   "python": 51,
+   "ts": 51.295,
+   "python": 51.3,
    "tol": 1.5,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: TUR growth median 4q",
-   "ts": 2.006,
-   "python": 2.01,
+   "ts": 1.831,
+   "python": 1.85,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: ZAF P(stress 5y)",
-   "ts": 0.083,
-   "python": 0.083,
+   "ts": 0.082,
+   "python": 0.084,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: ZAF P(recession 2y)",
-   "ts": 0.498,
-   "python": 0.502,
+   "ts": 0.557,
+   "python": 0.561,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: ZAF debt median 10y",
-   "ts": 92.882,
-   "python": 92.7,
-   "tol": 1.854,
+   "ts": 93.09,
+   "python": 93,
+   "tol": 1.86,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: ZAF growth median 4q",
-   "ts": 1.221,
-   "python": 1.25,
+   "ts": 0.996,
+   "python": 1.02,
    "tol": 0.12,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: SVK P(stress 5y)",
-   "ts": 0.124,
-   "python": 0.118,
+   "ts": 0.126,
+   "python": 0.121,
    "tol": 0.025,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: SVK P(recession 2y)",
-   "ts": 0.105,
-   "python": 0.103,
+   "ts": 0.122,
+   "python": 0.12,
    "tol": 0.03,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: SVK debt median 10y",
-   "ts": 85.4,
+   "ts": 85.453,
    "python": 85.4,
    "tol": 1.708,
    "ok": true
   },
   {
    "check": "us_higher_for_longer: SVK growth median 4q",
-   "ts": 2.677,
-   "python": 2.68,
+   "ts": 2.52,
+   "python": 2.53,
    "tol": 0.12,
    "ok": true
   }
