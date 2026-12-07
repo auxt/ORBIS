@@ -1,5 +1,5 @@
-// ORBIS offline support. Version d9f481992d.
-const CACHE = 'orbis-d9f481992d';
+// ORBIS offline support. Version 6fe79fb9b6.
+const CACHE = 'orbis-6fe79fb9b6';
 const ASSETS = [
   "./",
   "index.html",
